@@ -27,7 +27,7 @@ const SLIDES = [
   },
 ];
 
-const SLIDE_INTERVAL_MS = 5000;
+const SLIDE_INTERVAL_MS = 3000;
 
 export const HeroSlider = () => {
   const [activeIndex, setActiveIndex] = useState(0);
