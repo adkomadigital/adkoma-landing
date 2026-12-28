@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import { TEAM_MEMBERS } from "@/src/data/team";
 
-const AUTO_SCROLL_SPEED_PX_PER_SEC = 42;
+const AUTO_SCROLL_SPEED_PX_PER_SEC = 65;
 
 const DOT_WAVE_POINTS = Array.from({ length: 5 }, (_, row) =>
   Array.from({ length: 10 }, (__, col) => ({

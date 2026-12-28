@@ -27,13 +27,15 @@ const SLIDES = [
   },
 ];
 
+const SLIDE_INTERVAL_MS = 5000;
+
 export const HeroSlider = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
     const timer = setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % SLIDES.length);
-    }, 20000);
+    }, SLIDE_INTERVAL_MS);
 
     return () => clearInterval(timer);
   }, []);
