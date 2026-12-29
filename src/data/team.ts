@@ -1,9 +1,11 @@
+import priyaPhoto from "../../public/images/team/priya.jpeg";
+
 export const TEAM_MEMBERS = [
   {
     id: 1,
     name: "Priya Sharma",
     role: "HR Manager",
-    photoSrc: "/images/team/priya.jpeg",
+    photoSrc: priyaPhoto,
     photoPosition: "object-[50%_22%]",
     linkedinHandle: "https://www.linkedin.com/in/digitalpriya95/",
     linkedinUrl: "https://www.linkedin.com/in/digitalpriya95/",

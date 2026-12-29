@@ -1,7 +1,9 @@
 import {
   BarChart3,
+  ArrowRight,
   FileText,
   Megaphone,
+  MessageCircle,
   Search,
   Share2,
   Sparkles,
@@ -167,6 +169,26 @@ export const ServicesSection = () => {
               </div>
             ))}
           </div>
+        </div>
+
+        <div className="mt-10 flex justify-center lg:col-span-12">
+          <a
+            href="https://wa.me/919386936652"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group inline-flex h-14 w-full max-w-[300px] items-center justify-between gap-3 rounded-full bg-gradient-to-r from-[#128C7E] via-[#19b85b] to-[#25D366] px-5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(37,211,102,0.28)] ring-1 ring-white/70 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_34px_rgba(37,211,102,0.38)] active:translate-y-0 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/35"
+          >
+            <span className="flex items-center gap-3">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/20 ring-1 ring-white/25">
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              </span>
+              <span>Get a Free Consultation</span>
+            </span>
+            <ArrowRight
+              className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
+              aria-hidden="true"
+            />
+          </a>
         </div>
       </div>
     </section>
